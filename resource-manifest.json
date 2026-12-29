@@ -51,7 +51,10 @@
           "media/5b668644461698122ce9c01af36eb55f87a04cc540f90ed35e1343aa106014aa.png",
           "58c68266ef31287d6655c4d83d181476263c0fa2956445b68ed27fa2b30ecd4d"
         ],
-        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/arts/ui/storyreview/hubs/activity/storyentrypic_act50side.png": null,
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/arts/ui/storyreview/hubs/activity/storyentrypic_act50side.png": [
+          "media/c63f9621a996ea9e49deb13af9155fc07ae335246b16e3e6c9e5e6ad5a4dd620.jpg",
+          "1d0294f2bb7ccee9503da09c092bc4cfccd47e8e999a1109034de39de684bc9a"
+        ],
         "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/backgrounds/bg_cher_1.png": [
           "media/0bdc8f54343f3765d6e64c25575a8025cf4ce0eae3af3bb99e38dedaa0ec9593.png",
           "c973c8a66cec04aa42d0abfa92c68bb469b06fc9d357fc56ff2455ed582b16d5"
